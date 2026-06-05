@@ -1,0 +1,21 @@
+# Python caches and build outputs
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local configuration and logs
+.env
+.env.local
+config/config.local.json
+*.log
+.cache/
+
+# OS/editor files
+.DS_Store
+Thumbs.db

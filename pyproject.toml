@@ -1,0 +1,9 @@
+[project]
+name = "troveautopy"
+version = "0.1.0"
+description = "Read-only Trove x64 memory probing toolkit"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: troveautopy
+Version: 0.1.0
+Summary: Read-only Trove x64 memory probing toolkit
+Requires-Python: >=3.11
